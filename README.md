@@ -1,3 +1,4 @@
+[JobMarketAnalysis.ipynb](https://github.com/user-attachments/files/30614056/JobMarketAnalysis.ipynb)
 # 📊 Global AI & Data Job Market Analysis
 
 An exploratory data analysis (EDA) project examining trends in the global AI and Data job market, covering **90,000+ job listings** — job roles, experience levels, work modes, salaries, countries, and industries.
