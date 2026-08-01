@@ -26,9 +26,3 @@ An exploratory data analysis (EDA) project examining trends in the global AI and
 
 - `JobMarketAnalysis.ipynb` — the full notebook with all analysis, visualizations, and SQL queries
 
-## 🚀 How to Run
-
-1. Clone this repo
-2. Install dependencies: `pip install pandas numpy matplotlib seaborn`
-3. Open `JobMarketAnalysis.ipynb` in Jupyter Notebook or JupyterLab
-4. Run the cells in order
